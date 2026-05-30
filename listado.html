@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listado - Filtrado de Elementos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>📋 Listado de Productos</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="destacados.html">Destacados</a></li>
+                <li><a href="listado.html">Listado</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container">
+            <h2>Productos Disponibles</h2>
+
+            <div class="filtros-box">
+                <button id="btn-todos" class="btn btn-active">Mostrar Todos</button>
+                <button id="btn-frutas" class="btn">Solo Frutas</button>
+            </div>
+
+            <div id="listado-container" class="listado-grid">
+                <!-- Los productos se insertarán aquí con JavaScript -->
+            </div>
+
+            <p id="mensaje-filtro" class="mensaje-filtro"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sitio de Meriendas. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script-listado.js"></script>
+</body>
+</html>

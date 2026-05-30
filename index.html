@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meriendas - Página Principal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>🥪 Menú de Meriendas</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="destacados.html">Destacados</a></li>
+                <li><a href="listado.html">Listado</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container">
+            <h2>Nuestras Meriendas Disponibles</h2>
+            
+            <div id="meriendas-list" class="meriendas-grid">
+                <!-- Las meriendas se insertarán aquí con JavaScript -->
+            </div>
+
+            <div class="info-box">
+                <button id="btn-cantidad" class="btn">Mostrar cantidad de meriendas</button>
+                <p id="cantidad-texto" class="cantidad-info"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sitio de Meriendas. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script-index.js"></script>
+</body>
+</html>
